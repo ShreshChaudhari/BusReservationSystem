@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "vV7I6lxiJ9Dy7HEcrWWy/1o9YBS/0i3IpN8TVrwCV3sKjlK5cFUBR7bIcteAH/xD9nPr9d3cfG71QsuwxpmN1g==",
+  "success": true,
+  "projectFilePath": "D:\\Others\\booking_json\\booking_json\\booking_json.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\itsmy\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\itsmy\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\6.0.4\\microsoft.netcore.app.runtime.win-x86.6.0.4.nupkg.sha512",
+    "C:\\Users\\itsmy\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\6.0.4\\microsoft.windowsdesktop.app.runtime.win-x86.6.0.4.nupkg.sha512",
+    "C:\\Users\\itsmy\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\6.0.4\\microsoft.aspnetcore.app.runtime.win-x86.6.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

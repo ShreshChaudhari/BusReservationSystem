@@ -1,0 +1,157 @@
+﻿<Window x:Class="booking_json.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:booking_json"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="650" Width="900" WindowStartupLocation="CenterScreen">
+
+    <Window.Resources>
+        <local:ReservedConverter x:Key="reservedConverter"/>
+        <local:InverseBoolConverter x:Key="inverseBoolConverter"/>
+
+        <Style x:Key="seatButtonStyle" TargetType="Button">
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+
+        <Style x:Key="buttonStyle" TargetType="Button">
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="25"/>
+            <Setter Property="Margin" Value="0,0,5,0"/>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="25"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Margin="5,0" Background="#FF00E3FF">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Options"
+                       FontWeight="SemiBold"
+                       Margin="0,5,0,5"/>
+
+            <StackPanel Orientation="Horizontal"
+                        Grid.Row="1">
+                <Button x:Name="loadButton"
+                        Content="Load"
+                        Style="{StaticResource buttonStyle}"
+                        Click="loadButton_Click"/>
+
+                <Button x:Name="saveButton"
+                        Content="Save"
+                        Style="{StaticResource buttonStyle}"
+                        Click="saveButton_Click"/>
+
+                <Button x:Name="resetButton"
+                        Content="Reset"
+                        Style="{StaticResource buttonStyle}"
+                        Click="resetButton_Click"/>
+            </StackPanel>
+
+            <TextBlock Text="Seating"
+                       FontWeight="SemiBold"
+                       Margin="0,20,0,0"
+                       Grid.Row="2"/>
+
+            <TextBlock Text="Passenger Name"
+                       Margin="0,5,0,0"
+                       Grid.Row="3"/>
+            <TextBox x:Name="passengerNameTextBox"
+                             Grid.Row="4"/>
+
+            <!--<TextBlock Text="Select a seat or type seat
+                       Grid.Row="5"
+                       Margin="0,5,0,0"/>
+            <TextBox x:Name="seatTextBox"
+                     Grid.Row="6"/>-->
+            <TextBlock Text="Select a seat or type seat"
+                       Grid.Row="5"
+                       Margin="0,5,0,0"/>
+            <TextBox x:Name="seatTextBox"
+                     Grid.Row="6"/>
+            
+
+            <Button x:Name="allocateButton"
+                    Content="Allocate"
+                    Grid.Row="7"
+                    Margin="0,5,0,0"
+                    HorizontalAlignment="Left"
+                    Style="{StaticResource buttonStyle}"
+                    Click="allocateButton_Click"/>
+
+            <TextBlock Text="Remove Passenger"
+                       Margin="0,20,0,0"
+                       FontWeight="SemiBold"
+                       Grid.Row="8"/>
+            <TextBox x:Name="filterTextBox"
+                     Grid.Row="9"/>
+            <StackPanel Grid.Row="10"
+                        Margin="0,5,0,0"
+                        Orientation="Horizontal">
+                <RadioButton x:Name="seatRadioButton"
+                             Content="Seat Number"
+                             GroupName="filter"
+                             IsChecked="True"
+                             Margin="0,0,5,0"/>
+
+                <RadioButton x:Name="passengerRadioButton"
+                             Content="Passenger Name"
+                             GroupName="filter"/>
+            </StackPanel>
+            <Button x:Name="deleteButton"
+                    Content="Delete"
+                    Grid.Row="11"
+                    Margin="0,5,0,0"
+                    HorizontalAlignment="Left"
+                    Style="{StaticResource buttonStyle}"
+                    Click="deleteButton_Click"/>
+        </Grid>
+
+        <Grid Grid.Column="1">
+            <ItemsControl x:Name="seatsItemsControl" Background="#FF00E3FF">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate DataType="{x:Type local:Seat}">
+                        <Button Background="{Binding IsReserved,Converter={StaticResource reservedConverter}}"
+                                Margin="7"
+                                Click="Button_Click">
+                            <StackPanel>
+                                <TextBlock Text="{Binding Name}"/>
+                                <TextBlock Text="{Binding PassengerName}"/>
+                            </StackPanel>
+                        </Button>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Rows="5"
+                                     Columns="4"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+            </ItemsControl>
+        </Grid>
+    </Grid>
+</Window>

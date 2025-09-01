@@ -1,0 +1,48 @@
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.exe
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.deps.json
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.runtimeconfig.json
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.dll
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.pdb
+D:\Others\booking_json\booking_json\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.AssemblyReference.cache
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\MainWindow.g.cs
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\App.g.cs
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json_MarkupCompile.cache
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json_MarkupCompile.lref
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\MainWindow.baml
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.g.resources
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.GeneratedMSBuildEditorConfig.editorconfig
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.AssemblyInfoInputs.cache
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.AssemblyInfo.cs
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.CoreCompileInputs.cache
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.CopyComplete
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.dll
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\refint\booking_json.dll
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.pdb
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.genruntimeconfig.cache
+D:\Others\booking_json\booking_json\obj\Debug\net6.0-windows\ref\booking_json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.exe
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.deps.json
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.runtimeconfig.json
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\ref\booking_json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\booking_json.pdb
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.AssemblyReference.cache
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\MainWindow.g.cs
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\App.g.cs
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json_MarkupCompile.cache
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json_MarkupCompile.lref
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\MainWindow.baml
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.g.resources
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.GeneratedMSBuildEditorConfig.editorconfig
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.AssemblyInfoInputs.cache
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.AssemblyInfo.cs
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.CoreCompileInputs.cache
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.csproj.CopyComplete
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\ref\booking_json.dll
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.pdb
+E:\CONESTOGA\SEM 1\Software Development Tech -5 (PROG8145)\Project\booking_json\booking_json\obj\Debug\net6.0-windows\booking_json.genruntimeconfig.cache

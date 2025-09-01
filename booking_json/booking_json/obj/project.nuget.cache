@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "gXYsQdRUyznRchGUMwI5apwNhMqTjiMTJOtEMWd7ly1YSFXG1kr8xjvptowKK3Q0XxP1MVxeWbYHsPLLWggmYQ==",
+  "success": true,
+  "projectFilePath": "E:\\CONESTOGA\\SEM 1\\Software Development Tech -5 (PROG8145)\\Project\\booking_json\\booking_json\\booking_json.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
